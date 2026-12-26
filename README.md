@@ -11,7 +11,7 @@
 
 ### AI-Powered Industrial Radiographic Defect Detection
 
-[![CI](https://github.com/Sanskar121543/XRayDefectIQ/actions/workflows/ci.yml/badge.svg)](https://github.com/Sanskar121543/XRayDefectIQ/actions/workflows/ci.yml)
+[![CI](https://github.com/snorelax08/XRayDefectIQ/actions/workflows/main.yml/badge.svg)](https://github.com/snorelax08/XRayDefectIQ/actions/workflows/main.yml)
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.x-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io)
 [![YOLOv8](https://img.shields.io/badge/YOLO-Ultralytics-00FFFF?style=flat-square&logo=yolo&logoColor=black)](https://ultralytics.com)
@@ -23,7 +23,7 @@
 
 *Manual radiographic inspection is slow, inconsistent, and impossible to scale. XRayDefectIQ changes that.*
 
-![Overall Process](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/Overall%20process.jpeg)
+![Overall Process](assets/screenshots/Overall%20process.jpeg)
 
 </div>
 
@@ -54,7 +54,7 @@ It's built for real NDT workflows: weld inspection, casting analysis, aerospace 
 
 ## System Architecture
 
-![System Diagram](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/System%20diagram.jpeg)
+![System Diagram](assets/screenshots/System%20diagram.jpeg)
 
 <details>
 <summary>Text representation</summary>
@@ -99,7 +99,7 @@ It's built for real NDT workflows: weld inspection, casting analysis, aerospace 
 
 | Architecture | Application Flow | Class Structure |
 |:---:|:---:|:---:|
-| ![Architecture Diagram](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/Architecture%20diagram.jpeg) | ![Flow Diagram](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/Flow%20diagram.jpeg) | ![Class Diagram](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/Class%20diagram.jpeg) |
+| ![Architecture Diagram](assets/screenshots/Architecture%20diagram.jpeg) | ![Flow Diagram](assets/screenshots/Flow%20diagram.jpeg) | ![Class Diagram](assets/screenshots/Class%20diagram.jpeg) |
 
 ---
 
@@ -164,23 +164,23 @@ Detection metrics from the trained YOLO model evaluated on the held-out test set
 
 | Training Results | Results Overview |
 |:---:|:---:|
-| ![Training Results](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/Training%20results.jpeg) | ![Results](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/Results.jpeg) |
+| ![Training Results](assets/screenshots/Training%20results.jpeg) | ![Results](assets/screenshots/Results.jpeg) |
 
 **Confusion Matrix**
 
 | Raw | Normalized |
 |:---:|:---:|
-| ![Confusion Matrix](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/Confusion%20Matrix.jpeg) | ![Confusion Matrix Normalized](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/Confusion%20matrix%20normalized.jpeg) |
+| ![Confusion Matrix](assets/screenshots/Confusion%20Matrix.jpeg) | ![Confusion Matrix Normalized](assets/screenshots/Confusion%20matrix%20normalized.jpeg) |
 
 **Confidence & Recall Curves**
 
 | F1–Confidence | Precision–Confidence |
 |:---:|:---:|
-| ![F1 Confidence Curve](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/F1%20Confidence%20curve.jpeg) | ![Precision Confidence Curve](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/Precision%20Confidence%20Curve.jpeg) |
+| ![F1 Confidence Curve](assets/screenshots/F1%20Confidence%20curve.jpeg) | ![Precision Confidence Curve](assets/screenshots/Precision%20Confidence%20Curve.jpeg) |
 
 | Recall–Confidence | Precision–Recall |
 |:---:|:---:|
-| ![Recall Confidence Curve](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/Recall%20Confidence%20curve.jpeg) | ![Precision Recall Curve](https://raw.githubusercontent.com/Sanskar121543/XRayDefectIQ/main/assets/screenshots/Precision%20Recall%20Curve.jpeg) |
+| ![Recall Confidence Curve](assets/screenshots/Recall%20Confidence%20curve.jpeg) | ![Precision Recall Curve](assets/screenshots/Precision%20Recall%20Curve.jpeg) |
 
 ---
 
@@ -212,7 +212,7 @@ XRayDefectIQ/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/Sanskar121543/XRayDefectIQ.git
+git clone https://github.com/snorelax08/XRayDefectIQ.git
 cd XRayDefectIQ
 
 # 2. Install dependencies
@@ -294,6 +294,8 @@ XRayDefectIQ is built to fix all three. Fast inference over any X-ray image. Con
 
 <div align="center">
 
-Built by **Atharwa Vatsyayan**
+Built together by **[Atharwa Vatsyayan](https://github.com/snorelax08)** and **[Sanskar Shimpi](https://github.com/Sanskar121543)**
+
+Sanskar's copy of this project: [Sanskar121543/XRayDefectIQ](https://github.com/Sanskar121543/XRayDefectIQ)
 
 </div>
