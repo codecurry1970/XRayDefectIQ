@@ -294,8 +294,6 @@ XRayDefectIQ is built to fix all three. Fast inference over any X-ray image. Con
 
 <div align="center">
 
-Built together by **[Atharwa Vatsyayan](https://github.com/snorelax08)** and **[Sanskar Shimpi](https://github.com/Sanskar121543)**
-
-Sanskar's copy of this project: [Sanskar121543/XRayDefectIQ](https://github.com/Sanskar121543/XRayDefectIQ)
+Built by **[Atharwa Vatsyayan](https://github.com/snorelax08)**
 
 </div>
